@@ -127,14 +127,6 @@ int main(int argc, char **argv)
     (void)argc;
     (void)argv;
 
-    if (ammonia_bootstrap_disabled()) {
-        fprintf(stderr,
-                "ammonia: Safe Mode fully disabled via %s.safemode.disable "
-                "(skip launchd infection)\n",
-                SupportFolderP);
-        return 0;
-    }
-
     if (!pid) {
         fprintf(stderr, "could not locate Dock.app pid\n");
         return 1;
